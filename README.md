@@ -2,7 +2,7 @@
 
 [![Validate Multi-Framework Control Crosswalk](https://github.com/Tsukneeahh/multi-framework-control-crosswalk/actions/workflows/validate-crosswalk.yml/badge.svg)](https://github.com/Tsukneeahh/multi-framework-control-crosswalk/actions/workflows/validate-crosswalk.yml)
 
-**A machine-readable GRC control library and Python CLI engine implementing a "Test Once, Comply Many" architecture across SOC 2, PCI DSS 4.0, NIST 800-53 Rev 5, and ISO 27001:2022.**
+**A machine-readable GRC control library and Python CLI engine implementing a "Test Once, Comply Many" architecture across SOC 2, PCI DSS v4.0.1, NIST 800-53 Rev 5, and ISO 27001:2022.**
 
 ---
 
@@ -22,7 +22,7 @@ Scaling SaaS and fintech engineering teams frequently suffer from "audit fatigue
 # 1. Install dependencies
 pip install -r requirements.txt
 
-# 2. Generate a full PCI DSS 4.0 readiness checklist
+# 2. Generate a full PCI DSS v4.0.1 readiness checklist
 python gap_analyzer.py --framework pci_dss_4
 
 # 3. Isolate only unimplemented gaps for SOC 2

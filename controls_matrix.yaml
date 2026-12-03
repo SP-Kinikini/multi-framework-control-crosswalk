@@ -2,7 +2,7 @@ metadata:
   schema_version: "1.0"
   last_reviewed: "2026-12-01"
   owner: "GRC Engineering"
-  description: "Unified control crosswalk mapping common cloud security controls across SOC 2, PCI DSS 4.0, NIST 800-53 Rev 5, and ISO 27001:2022."
+  description: "Unified control crosswalk mapping common cloud security controls across SOC 2, PCI DSS v4.0.1, NIST 800-53 Rev 5, and ISO 27001:2022."
 
 controls:
   - control_id: "CTRL-IAM-01"
